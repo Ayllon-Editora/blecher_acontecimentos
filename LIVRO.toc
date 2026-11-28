@@ -45,11 +45,10 @@
 \contentsline {section}{xliii}{106}{}%
 \contentsline {section}{xliv}{107}{}%
 \contentsline {section}{xlv}{110}{}%
-\contentsline {part}{Apêndice}{111}{}%
-\contentsline {chapter}{Posfácio, \textit {por Fábio Zuker}}{113}{}%
-\contentsline {section}{Que sublime é ser louco}{114}{}%
-\contentsline {section}{O surrealismo e a cidade}{115}{}%
-\contentsline {section}{Um corpo poroso}{116}{}%
-\contentsline {section}{A política da exclusão}{117}{}%
-\contentsline {section}{O jovem Blecher}{118}{}%
+\contentsline {chapter}{Posfácio, \textit {por Fábio Zuker}}{111}{}%
+\contentsline {section}{Que sublime é ser louco}{112}{}%
+\contentsline {section}{O surrealismo e a cidade}{113}{}%
+\contentsline {section}{Um corpo poroso}{114}{}%
+\contentsline {section}{A política da exclusão}{115}{}%
+\contentsline {section}{O jovem Blecher}{116}{}%
 \babel@toc {brazilian}{}\relax 

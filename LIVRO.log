@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2025.8.11)  20 NOV 2025 18:02
+This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2025.8.11)  28 NOV 2026 17:24
  restricted system commands enabled.
 **LIVRO.tex
 (./LIVRO.tex
@@ -1115,7 +1115,12 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
 
 \openout2 = INPUTS.aux
-(./INPUTS.tex (./1-fronte.tex)
+(./INPUTS.tex (./1-fronte.tex
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `Formular' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+)
 
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmtt' (encoding: TU).
@@ -1177,18 +1182,9 @@ Underfull \hbox (badness 10000) in paragraph at lines 64--65
 
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 67--68
-
- []
-
 )
 
 [2] (./3-rosto.tex
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `Formular' (encoding: TU).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
 
 Package fontspec Info: 
 (fontspec)             Font family 'TimesNewRoman(0)' created for font 'Times
@@ -1787,76 +1783,19 @@ Package lettrine.sty Info: Targeted height = 32.2808pt
 
 [112]
 
-[113
-
-]
+[113]
 
 [114]
 
 [115]
 
-[116]
+[116]) (./Y-publicidade.tex
 
 [117]
 
-[118]) (./Y-publicidade.tex
+[118])
 
-[119]
-
-[120]
-<img/AYLLON.pdf, id=385, 256.07469pt x 42.67915pt>
-File: img/AYLLON.pdf Graphic file (type pdf)
-<use img/AYLLON.pdf>
-Package luatex.def Info: img/AYLLON.pdf  used on input line 28.
-(luatex.def)             Requested size: 115.4995pt x 19.24971pt.
-<img/HEDRA_EDICOES.pdf, id=386, 256.07469pt x 62.59605pt>
-File: img/HEDRA_EDICOES.pdf Graphic file (type pdf)
-<use img/HEDRA_EDICOES.pdf>
-Package luatex.def Info: img/HEDRA_EDICOES.pdf  used on input line 58.
-(luatex.def)             Requested size: 115.4995pt x 28.2329pt.
-
-
-[121<./img/AYLLON.pdf><./img/HEDRA_EDICOES.pdf>]
-
-[122]
-<img/METABIBLIOTECA.pdf, id=416, 256.07469pt x 42.67915pt>
-File: img/METABIBLIOTECA.pdf Graphic file (type pdf)
-<use img/METABIBLIOTECA.pdf>
-Package luatex.def Info: img/METABIBLIOTECA.pdf  used on input line 195.
-(luatex.def)             Requested size: 115.4995pt x 19.24971pt.
-
-
-[123<./img/METABIBLIOTECA.pdf>]
-<img/PAIDEIA.pdf, id=427, 256.07469pt x 42.67915pt>
-File: img/PAIDEIA.pdf Graphic file (type pdf)
-<use img/PAIDEIA.pdf>
-Package luatex.def Info: img/PAIDEIA.pdf  used on input line 247.
-(luatex.def)             Requested size: 115.4995pt x 19.24971pt.
-<img/QUE_HORAS_SAO.pdf, id=428, 256.07469pt x 42.67915pt>
-File: img/QUE_HORAS_SAO.pdf Graphic file (type pdf)
-<use img/QUE_HORAS_SAO.pdf>
-Package luatex.def Info: img/QUE_HORAS_SAO.pdf  used on input line 279.
-(luatex.def)             Requested size: 115.4995pt x 19.24971pt.
-<img/MUNDO_INDIGENA.pdf, id=429, 256.07469pt x 62.59605pt>
-File: img/MUNDO_INDIGENA.pdf Graphic file (type pdf)
-<use img/MUNDO_INDIGENA.pdf>
-Package luatex.def Info: img/MUNDO_INDIGENA.pdf  used on input line 319.
-(luatex.def)             Requested size: 115.4995pt x 28.2329pt.
-
-
-[124<./img/PAIDEIA.pdf><./img/QUE_HORAS_SAO.pdf>]
-<img/ANARC.pdf, id=447, 256.07469pt x 42.67915pt>
-File: img/ANARC.pdf Graphic file (type pdf)
-<use img/ANARC.pdf>
-Package luatex.def Info: img/ANARC.pdf  used on input line 371.
-(luatex.def)             Requested size: 115.4995pt x 19.24971pt.
-)
-
-[125<./img/MUNDO_INDIGENA.pdf><./img/ANARC.pdf>] (./Z-colofon.tex
-
-[126]
-
-[127]
+[119] (./Z-colofon.tex
 
 Package fontspec Info: 
 (fontspec)             Font family 'MinionPro(1)' created for font 'Minion
@@ -1886,12 +1825,13 @@ Package fontspec Info:
 (fontspec)             Pro/BI:mode=node;script=latn;language=dflt;+smcp;"
 
 LaTeX Font Info:    Trying to load font information for U+OrnementsADF on input
- line 20.
- (/usr/local/texlive/2025/texmf-dist/tex/latex/adforn/uornementsadf.fd
+ line 18.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/adforn/uornementsadf.fd
 File: uornements.fd v1.2 2024/09/29 font definitions for U/OrnementsADF.
 )))
 
-[128]
+[120]
 
 ******************************************************
 Stock height and width: 845.04684pt by 597.50787pt
@@ -1921,32 +1861,35 @@ LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2020/03/25>
  ***********
 )
+(\end occurred inside a group at level 1)
+
+### semi simple group (level 1) entered at line 6 (\begingroup)
+### bottom level
 
 Here is how much of LuaTeX's memory you used:
- 15495 strings out of 475506
+ 15427 strings out of 475506
  125061,1144653 words of node,token memory allocated
- 1479 words of node memory still in use:
-   7 hlist, 1 vlist, 1 rule, 1 disc, 1 local_par, 11 glue, 8 kern, 1 penalty, 13
- glyph, 42 attribute, 186 glue_spec, 22 attribute_list, 3 shape, 4 write, 4 pdf_
-colorstack nodes
-   avail lists: 1:2,2:2837,3:514,4:253,5:4063,6:174,7:7488,8:3,9:845,10:74,11:70
-6
- 38095 multiletter control sequences out of 65536+600000
- 162 fonts using 32278583 bytes
- 85i,16n,99p,1001b,631s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 1562 words of node memory still in use:
+   8 hlist, 1 vlist, 2 rule, 1 disc, 1 local_par, 11 glue, 8 kern, 1 penalty, 1 
+margin_kern, 14 glyph, 43 attribute, 196 glue_spec, 23 attribute_list, 3 shape, 
+4 write, 4 pdf_colorstack nodes
+   avail lists: 1:1,2:663,3:182,4:106,5:4040,6:43,7:6727,8:3,9:490,10:74,11:706
+ 38048 multiletter control sequences out of 65536+600000
+ 163 fonts using 32575231 bytes
+ 85i,16n,99p,1001b,445s stack positions out of 10000i,1000n,20000p,200000b,200000s
 {/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/adforn/OrnementsADF.enc}</Sy
 stem/Library/Fonts/Supplemental/Times New Roman.ttf></Users/suzana/Library/Fonts
 /Formular-Italic.otf></Users/suzana/Library/Fonts/Formular-Bold.otf></Users/suza
-na/Library/Fonts/Formular-Regular.otf></Users/suzana/Library/Fonts/MinionPro-It.
-otf></Users/suzana/Library/Fonts/MinionPro-Regular.otf></Users/suzana/Library/Fo
-nts/MinionPro-Bold.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/public
+na/Library/Fonts/MinionPro-It.otf></Users/suzana/Library/Fonts/MinionPro-Regular
+.otf></Users/suzana/Library/Fonts/MinionPro-Bold.otf></Users/suzana/Library/Font
+s/Formular-Regular.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/public
 /lm/lmmono8-regular.otf></usr/local/texlive/2025/texmf-dist/fonts/type1/arkandis
 /adforn/OrnementsADF.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/
 amsfonts/latxfont/lcirclew.pfb>
-Output written on LIVRO.pdf (128 pages, 602275 bytes).
+Output written on LIVRO.pdf (120 pages, 508809 bytes).
 
-PDF statistics: 540 PDF objects out of 1000 (max. 8388607)
- 348 compressed objects within 4 object streams
+PDF statistics: 446 PDF objects out of 1000 (max. 8388607)
+ 295 compressed objects within 3 object streams
  0 named destinations out of 1000 (max. 131072)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
 
